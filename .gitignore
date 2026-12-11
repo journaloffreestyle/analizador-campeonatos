@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+datos/cache/
+datos/campeonatos.db
+datos/campeonatos.db-wal
+datos/campeonatos.db-shm
+datos/datos.json
