@@ -19,9 +19,9 @@ NOMBRE_LIGA = "Primera Division de Chile"
 # Se extiende solo hasta el ano en curso para que la actualizacion siga funcionando.
 TEMPORADAS = list(range(2018, datetime.now().year + 1))
 
-# Fase de prueba: el dashboard muestra solo estas temporadas.
+# Temporadas que muestra el dashboard.
 # Dejar en None para mostrar todas las que esten cargadas en la base.
-TEMPORADAS_VISIBLES = [2026]
+TEMPORADAS_VISIBLES = [2025, 2026]
 
 BASE_SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 BASE_V2 = "https://site.api.espn.com/apis/v2/sports/soccer"

@@ -5,10 +5,10 @@ base local SQLite y dashboard HTML con tema aurinegro y marca "Journal of Freest
 
 ## Alcance de la prueba (2026 Primera A)
 
-Esta fase valida el producto con una sola temporada y una sola división:
+Esta fase valida el producto con dos temporadas y una sola división:
 
 **Dentro del alcance**
-- Primera División de Chile 2026 completa: 16 clubes, 240 partidos.
+- Primera División de Chile 2025 y 2026 completas: 16 clubes, 240 partidos por temporada. El visor permite alternar entre temporadas.
 - Tabla oficial, resultados y estadísticas de club basadas en goles y tarjetas: puntos, local/visita, goles, penales, amarillas, rojas, vallas invictas, rachas y goles por franja.
 - KPIs por club: ganados, empatados y perdidos, tarjetas y penales, con desglose local/visita.
 - Puntos y posición por fecha (1 a 30) por club, y versión comparada de hasta cuatro clubes en Comparador.
@@ -18,7 +18,7 @@ Esta fase valida el producto con una sola temporada y una sola división:
 - Actualización manual desde ESPN, con cache local.
 
 **Fuera del alcance de esta fase**
-- Primera B, Copa Chile y otras divisiones o temporadas: el visor publicado contiene solo 2026.
+- Primera B, Copa Chile y otras divisiones o temporadas: el visor publicado contiene 2025 y 2026.
 - Métricas avanzadas de club (posesión, tiros, pases, córners, entradas): se descargan y almacenan, pero no se muestran en esta fase.
 - Minutos jugados, xG, lesiones, alineaciones/táctica y valores de mercado (no están en la fuente elegida).
 - Predicciones o modelos.
@@ -139,15 +139,14 @@ con el marcador oficial (resoluciones administrativas) y los partidos sin estad�
 Esos controles quedan registrados en `datos/datos.json` y se resumen aquí; la pestaña
 "Datos y fuente" se retiró del alcance de esta fase.
 
-Estado de la temporada 2026 al 2026-12-11:
+Estado de las temporadas al 2026-12-14:
 
-- 240/240 partidos con estadísticas de equipo y planillas.
-- 16 clubes, 506 jugadores con al menos un partido.
-- Tabla oficial y tabla calculada: 0 diferencias.
-- 2 partidos con marcador administrativo distinto a los goles registrados en eventos.
+- 2026: 240/240 partidos con estadísticas de equipo y planillas; 16 clubes, 506 jugadores con al menos un partido; tabla oficial y tabla calculada con 0 diferencias; 2 partidos con marcador administrativo distinto a los goles registrados en eventos.
+- 2025: 240/240 partidos con detalle; 16 clubes, 450 jugadores con al menos un partido; tabla oficial y tabla calculada con 0 diferencias; 1 partido con marcador administrativo distinto a los goles registrados en eventos; 160/240 partidos con estadísticas de equipo y planillas.
 
 ## Límites conocidos
 
+- **Temporada 2025 sin planillas en ESPN (febrero-mayo)**: 80 partidos jugados entre el 2025-02-15 y el 2025-05-20 no tienen estadísticas de equipo ni de jugador en ESPN (boxscore vacío y rosters sin stats). Los KPIs de club basados en planilla (tarjetas, posesión, tiros, faltas, córners, pases) y la tabla de jugadores (partidos jugados, goles, asistencias) solo cubren los 160 partidos restantes de la temporada. Resultados, tabla oficial, forma, rachas, penales y goles por franja están completos porque salen del marcador y de los eventos.
 - **Sin minutos jugados ni xG**: los ratios por jugador se calculan por partido disputado.
 - **Posición del jugador**: si siempre ingresó desde el banco queda como `SUP`; ESPN no
   informa una posición específica en ese caso.
